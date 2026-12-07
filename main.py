@@ -1,7 +1,7 @@
 """One-line excuse entry.
 
 Writes the excuse exactly as written to /output/entry.txt.
-No trailing newline, no extra output, no surprises.
+No trailing newline, no extra output; the file holds one line and nothing else.
 """
 
 import os
